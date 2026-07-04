@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="tg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MEGA WEB SHOP</title>
+<link rel="stylesheet" href="nurov.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+  <h1>⚡ MEGA SHOP</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#products">Products</a>
+    <a href="#services">Services</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <h2>Big Modern Web Store</h2>
+  <p>Buy anything fast, safe and easy</p>
+  <button onclick="scrollToProducts()">Start Shopping</button>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+  <div>🔥 10K+ Users</div>
+  <div>🛒 500+ Products</div>
+  <div>⚡ Fast Delivery</div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products" id="products"></section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <h2>Our Services</h2>
+  <div class="grid">
+    <div>💳 Payment System</div>
+    <div>🚀 Fast Delivery</div>
+    <div>🔐 Secure Shop</div>
+    <div>📞 24/7 Support</div>
+  </div>
+</section>
+
+<!-- POPUP -->
+<div class="popup" id="popup">
+  <div class="box">
+    <span onclick="closePopup()">×</span>
+    <h2 id="pName"></h2>
+    <p id="pPrice"></p>
+  </div>
+</div>
+
+<script src="nurov.js"></script>
+</body>
+</html>
